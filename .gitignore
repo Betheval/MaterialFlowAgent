@@ -1,0 +1,6 @@
+# Ignorar archivos de macOS
+.DS_Store
+
+# Ignorar cache de Python
+__pycache__/
+*.pyc
